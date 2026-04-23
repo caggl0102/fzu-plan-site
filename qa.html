@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI智能问答 - 福州大学城联合研究生院学科交叉联盟智慧展示平台</title>
+  <link rel="stylesheet" href="./css/common.css" />
+  <link rel="stylesheet" href="./css/qa.css" />
+</head>
+<body>
+  <!-- 顶部导航 -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="./index.html" class="brand">
+        <div class="brand-badge">AI+</div>
+        <div class="brand-text">
+          <h1>福州大学城联合研究生院</h1>
+          <p>学科交叉联盟智慧展示平台</p>
+        </div>
+      </a>
+
+      <nav class="main-nav">
+        <a href="./index.html">首页</a>
+        <a href="./intro.html">介绍页</a>
+        <a href="./training.html">特色培养范式</a>
+        <a href="./achievements.html">建设成效</a>
+        <a href="./qa.html">AI智能问答</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 页面首屏 -->
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div class="page-hero-badge">AI Q&A DEMO</div>
+        <h2>AI 智能问答演示页</h2>
+        <p>
+          当前页面为前端演示版，基于项目方案材料预设问答内容。
+          可用于比赛现场演示“智能助手”效果，后续再决定是否接入真实模型。
+        </p>
+      </div>
+    </section>
+
+    <!-- 问答主体 -->
+    <section class="section qa-section">
+      <div class="container">
+        <div class="qa-layout">
+          <!-- 左侧问题区 -->
+          <aside class="qa-sidebar card">
+            <div class="sidebar-top">
+              <span class="sidebar-tag">QUESTION BANK</span>
+              <h3>推荐提问</h3>
+              <p>先点击下面的问题进行演示，也可以自己输入问题。</p>
+            </div>
+
+            <div class="question-group">
+              <h4>项目定位类</h4>
+              <div class="question-list">
+                <button class="question-btn" data-question="这个计划的核心目标是什么？">
+                  这个计划的核心目标是什么？
+                </button>
+                <button class="question-btn" data-question="为什么要建设国家交叉学科中心？">
+                  为什么要建设国家交叉学科中心？
+                </button>
+                <button class="question-btn" data-question="这个平台主要解决什么问题？">
+                  这个平台主要解决什么问题？
+                </button>
+              </div>
+            </div>
+
+            <div class="question-group">
+              <h4>培养模式类</h4>
+              <div class="question-list">
+                <button class="question-btn" data-question="现有联合培养模式是什么？">
+                  现有联合培养模式是什么？
+                </button>
+                <button class="question-btn" data-question="当前培养模式存在哪些不足？">
+                  当前培养模式存在哪些不足？
+                </button>
+                <button class="question-btn" data-question="新模式相比现有模式有哪些变化？">
+                  新模式相比现有模式有哪些变化？
+                </button>
+              </div>
+            </div>
+
+            <div class="question-group">
+              <h4>平台与保障类</h4>
+              <div class="question-list">
+                <button class="question-btn" data-question="三大交叉平台分别是什么？">
+                  三大交叉平台分别是什么？
+                </button>
+                <button class="question-btn" data-question="保障措施有哪些？">
+                  保障措施有哪些？
+                </button>
+                <button class="question-btn" data-question="改革赋能方向有哪些？">
+                  改革赋能方向有哪些？
+                </button>
+              </div>
+            </div>
+
+            <div class="sidebar-note">
+              <h4>当前演示说明</h4>
+              <p>
+                当前为静态网页演示版，回答内容基于已整理的项目方案材料生成，
+                主要用于展示页面设计与交互逻辑。
+              </p>
+            </div>
+          </aside>
+
+          <!-- 右侧聊天区 -->
+          <section class="qa-main card">
+            <div class="qa-main-top">
+              <div>
+                <span class="chat-mode">当前模式：项目智能问答演示</span>
+                <h3>项目 AI 小助手</h3>
+              </div>
+              <button id="clearChatBtn" class="clear-btn">清空对话</button>
+            </div>
+
+            <div id="chatWindow" class="chat-window">
+              <div class="message assistant">
+                <div class="avatar">AI</div>
+                <div class="bubble">
+                  <div class="bubble-head">
+                    <span>智能助手</span>
+                  </div>
+                  <p>
+                    你好！我是本项目的 AI 智能问答演示助手。
+                    你可以直接点击左侧推荐问题，也可以在下方输入框中自行提问。
+                  </p>
+                  <div class="welcome-tips">
+                    <span>可问方向：</span>
+                    <span class="tip-chip">建设目标</span>
+                    <span class="tip-chip">培养模式</span>
+                    <span class="tip-chip">三大平台</span>
+                    <span class="tip-chip">保障措施</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="chat-input-area">
+              <textarea
+                id="questionInput"
+                class="chat-textarea"
+                placeholder="请输入你的问题，例如：三大交叉平台分别是什么？"
+              ></textarea>
+
+              <div class="input-actions">
+                <div class="input-hint">
+                  支持演示提问；当前版本使用前端预设问答，不连接真实大模型接口。
+                </div>
+                <button id="sendBtn" class="btn btn-primary send-btn">发送问题</button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- 演示能力说明 -->
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">DEMO ABILITY</span>
+          <h2>这一页能演示什么</h2>
+          <p>
+            虽然当前不是真实大模型，但已经可以完整演示“AI 问答页面”的视觉效果与基础交互逻辑。
+          </p>
+        </div>
+
+        <div class="demo-grid">
+          <div class="card demo-card">
+            <div class="demo-icon">问</div>
+            <h3>点击提问</h3>
+            <p>点击左侧预设问题，立即生成演示回答。</p>
+          </div>
+
+          <div class="card demo-card">
+            <div class="demo-icon">输</div>
+            <h3>输入匹配</h3>
+            <p>自己输入关键词问题，也能匹配到对应答案。</p>
+          </div>
+
+          <div class="card demo-card">
+            <div class="demo-icon">演</div>
+            <h3>比赛演示</h3>
+            <p>适合现场展示项目逻辑、页面设计与问答交互能力。</p>
+          </div>
+
+          <div class="card demo-card">
+            <div class="demo-icon">扩</div>
+            <h3>后续扩展</h3>
+            <p>未来可继续接入真实模型接口或知识库检索系统。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div>
+        <h3>福州大学城联合研究生院学科交叉联盟智慧展示平台</h3>
+        <p>当前版本：网页展示框架版 / PC端演示版</p>
+      </div>
+      <div>
+        <p>适用场景：比赛展示、项目汇报、后续功能扩展</p>
+        <p>© <span id="year"></span> FZU-PLAN-SITE</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/qa.js"></script>
+  <script src="./js/common.js"></script>
+</body>
+</html>

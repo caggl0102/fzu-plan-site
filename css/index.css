@@ -1,0 +1,274 @@
+/* ===== 首页首屏 ===== */
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 88px 0 72px;
+  background:
+    radial-gradient(circle at top left, rgba(24, 183, 162, 0.14), transparent 28%),
+    radial-gradient(circle at top right, rgba(18, 58, 114, 0.16), transparent 30%),
+    linear-gradient(180deg, #f8fbff 0%, #f4f7fb 100%);
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(18, 58, 114, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(18, 58, 114, 0.03) 1px, transparent 1px);
+  background-size: 32px 32px;
+  pointer-events: none;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.hero-tag {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 999px;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid rgba(24, 183, 162, 0.15);
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+.hero-title {
+  font-size: 56px;
+  line-height: 1.18;
+  color: var(--primary);
+  margin-bottom: 22px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.hero-desc {
+  max-width: 860px;
+  margin: 0 auto;
+  font-size: 18px;
+  color: var(--text-secondary);
+}
+
+.hero-actions {
+  margin-top: 34px;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hero-cards {
+  margin-top: 54px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.hero-card {
+  text-align: left;
+  padding: 28px 22px;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(18, 58, 114, 0.06);
+  border-radius: 22px;
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.06);
+  backdrop-filter: blur(6px);
+}
+
+.hero-card-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+  color: #fff;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.hero-card h3 {
+  font-size: 20px;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.hero-card p {
+  font-size: 15px;
+  color: var(--text-secondary);
+}
+
+/* ===== 项目概览 ===== */
+.overview-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 24px;
+}
+
+.overview-main,
+.overview-side {
+  padding: 32px;
+}
+
+.overview-main h3,
+.overview-side h3 {
+  font-size: 24px;
+  color: var(--primary);
+  margin-bottom: 14px;
+}
+
+.overview-main p {
+  font-size: 16px;
+  color: #475467;
+}
+
+.keyword-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.keyword-list span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: #f3f8ff;
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 700;
+  border: 1px solid #dce8f8;
+}
+
+/* ===== 模块区 ===== */
+.module-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.module-card {
+  display: block;
+  padding: 28px 24px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.module-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 36px rgba(18, 58, 114, 0.12);
+}
+
+.module-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(18, 58, 114, 0.12), rgba(24, 183, 162, 0.16));
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.module-card h3 {
+  font-size: 22px;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.module-card p {
+  font-size: 15px;
+  color: var(--text-secondary);
+  min-height: 72px;
+}
+
+.module-link {
+  display: inline-block;
+  margin-top: 18px;
+  color: var(--accent);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* ===== 路线图 ===== */
+.roadmap {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.roadmap-item {
+  padding: 28px 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.roadmap-item::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+}
+
+.roadmap-step {
+  display: inline-block;
+  margin-bottom: 14px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #edf4ff;
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.roadmap-item h3 {
+  font-size: 22px;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.roadmap-item p {
+  color: var(--text-secondary);
+  font-size: 15px;
+}
+
+/* ===== 适配 ===== */
+@media (max-width: 1200px) {
+  .hero-cards,
+  .module-grid,
+  .roadmap {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .overview-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 36px;
+  }
+
+  .hero-desc {
+    font-size: 16px;
+  }
+
+  .hero-cards,
+  .module-grid,
+  .roadmap {
+    grid-template-columns: 1fr;
+  }
+}
